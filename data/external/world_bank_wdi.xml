@@ -1,0 +1,633 @@
+<?xml version='1.0' encoding='utf-8'?>
+<wb:data xmlns:wb="http://www.worldbank.org" page="1" pages="1" per_page="100" total="63" lastupdated="2026-11-11">
+  <wb:data>
+    <wb:indicator id="FP.CPI.TOTL.ZG">Inflation, consumer prices (annual %)</wb:indicator>
+    <wb:country id="CN">China</wb:country>
+    <wb:countryiso3code>CHN</wb:countryiso3code>
+    <wb:date>2025</wb:date>
+    <wb:value>0.0595646916565402</wb:value>
+    <wb:unit />
+    <wb:obs_status />
+    <wb:decimal>1</wb:decimal>
+  </wb:data>
+  <wb:data>
+    <wb:indicator id="FP.CPI.TOTL.ZG">Inflation, consumer prices (annual %)</wb:indicator>
+    <wb:country id="CN">China</wb:country>
+    <wb:countryiso3code>CHN</wb:countryiso3code>
+    <wb:date>2024</wb:date>
+    <wb:value>0.218128938439177</wb:value>
+    <wb:unit />
+    <wb:obs_status />
+    <wb:decimal>1</wb:decimal>
+  </wb:data>
+  <wb:data>
+    <wb:indicator id="FP.CPI.TOTL.ZG">Inflation, consumer prices (annual %)</wb:indicator>
+    <wb:country id="CN">China</wb:country>
+    <wb:countryiso3code>CHN</wb:countryiso3code>
+    <wb:date>2023</wb:date>
+    <wb:value>0.23483682889305</wb:value>
+    <wb:unit />
+    <wb:obs_status />
+    <wb:decimal>1</wb:decimal>
+  </wb:data>
+  <wb:data>
+    <wb:indicator id="FP.CPI.TOTL.ZG">Inflation, consumer prices (annual %)</wb:indicator>
+    <wb:country id="CN">China</wb:country>
+    <wb:countryiso3code>CHN</wb:countryiso3code>
+    <wb:date>2022</wb:date>
+    <wb:value>1.9735755573905</wb:value>
+    <wb:unit />
+    <wb:obs_status />
+    <wb:decimal>1</wb:decimal>
+  </wb:data>
+  <wb:data>
+    <wb:indicator id="FP.CPI.TOTL.ZG">Inflation, consumer prices (annual %)</wb:indicator>
+    <wb:country id="CN">China</wb:country>
+    <wb:countryiso3code>CHN</wb:countryiso3code>
+    <wb:date>2021</wb:date>
+    <wb:value>0.981015135544881</wb:value>
+    <wb:unit />
+    <wb:obs_status />
+    <wb:decimal>1</wb:decimal>
+  </wb:data>
+  <wb:data>
+    <wb:indicator id="FP.CPI.TOTL.ZG">Inflation, consumer prices (annual %)</wb:indicator>
+    <wb:country id="CN">China</wb:country>
+    <wb:countryiso3code>CHN</wb:countryiso3code>
+    <wb:date>2020</wb:date>
+    <wb:value>2.41942189457782</wb:value>
+    <wb:unit />
+    <wb:obs_status />
+    <wb:decimal>1</wb:decimal>
+  </wb:data>
+  <wb:data>
+    <wb:indicator id="FP.CPI.TOTL.ZG">Inflation, consumer prices (annual %)</wb:indicator>
+    <wb:country id="CN">China</wb:country>
+    <wb:countryiso3code>CHN</wb:countryiso3code>
+    <wb:date>2019</wb:date>
+    <wb:value>2.89923416358226</wb:value>
+    <wb:unit />
+    <wb:obs_status />
+    <wb:decimal>1</wb:decimal>
+  </wb:data>
+  <wb:data>
+    <wb:indicator id="FP.CPI.TOTL.ZG">Inflation, consumer prices (annual %)</wb:indicator>
+    <wb:country id="JP">Japan</wb:country>
+    <wb:countryiso3code>JPN</wb:countryiso3code>
+    <wb:date>2025</wb:date>
+    <wb:value>3.17253034260247</wb:value>
+    <wb:unit />
+    <wb:obs_status />
+    <wb:decimal>1</wb:decimal>
+  </wb:data>
+  <wb:data>
+    <wb:indicator id="FP.CPI.TOTL.ZG">Inflation, consumer prices (annual %)</wb:indicator>
+    <wb:country id="JP">Japan</wb:country>
+    <wb:countryiso3code>JPN</wb:countryiso3code>
+    <wb:date>2024</wb:date>
+    <wb:value>2.7385368163524</wb:value>
+    <wb:unit />
+    <wb:obs_status />
+    <wb:decimal>1</wb:decimal>
+  </wb:data>
+  <wb:data>
+    <wb:indicator id="FP.CPI.TOTL.ZG">Inflation, consumer prices (annual %)</wb:indicator>
+    <wb:country id="JP">Japan</wb:country>
+    <wb:countryiso3code>JPN</wb:countryiso3code>
+    <wb:date>2023</wb:date>
+    <wb:value>3.26813365933163</wb:value>
+    <wb:unit />
+    <wb:obs_status />
+    <wb:decimal>1</wb:decimal>
+  </wb:data>
+  <wb:data>
+    <wb:indicator id="FP.CPI.TOTL.ZG">Inflation, consumer prices (annual %)</wb:indicator>
+    <wb:country id="JP">Japan</wb:country>
+    <wb:countryiso3code>JPN</wb:countryiso3code>
+    <wb:date>2022</wb:date>
+    <wb:value>2.49770278172254</wb:value>
+    <wb:unit />
+    <wb:obs_status />
+    <wb:decimal>1</wb:decimal>
+  </wb:data>
+  <wb:data>
+    <wb:indicator id="FP.CPI.TOTL.ZG">Inflation, consumer prices (annual %)</wb:indicator>
+    <wb:country id="JP">Japan</wb:country>
+    <wb:countryiso3code>JPN</wb:countryiso3code>
+    <wb:date>2021</wb:date>
+    <wb:value>-0.233352779398263</wb:value>
+    <wb:unit />
+    <wb:obs_status />
+    <wb:decimal>1</wb:decimal>
+  </wb:data>
+  <wb:data>
+    <wb:indicator id="FP.CPI.TOTL.ZG">Inflation, consumer prices (annual %)</wb:indicator>
+    <wb:country id="JP">Japan</wb:country>
+    <wb:countryiso3code>JPN</wb:countryiso3code>
+    <wb:date>2020</wb:date>
+    <wb:value>-0.024995834027731</wb:value>
+    <wb:unit />
+    <wb:obs_status />
+    <wb:decimal>1</wb:decimal>
+  </wb:data>
+  <wb:data>
+    <wb:indicator id="FP.CPI.TOTL.ZG">Inflation, consumer prices (annual %)</wb:indicator>
+    <wb:country id="JP">Japan</wb:country>
+    <wb:countryiso3code>JPN</wb:countryiso3code>
+    <wb:date>2019</wb:date>
+    <wb:value>0.468776159383949</wb:value>
+    <wb:unit />
+    <wb:obs_status />
+    <wb:decimal>1</wb:decimal>
+  </wb:data>
+  <wb:data>
+    <wb:indicator id="FP.CPI.TOTL.ZG">Inflation, consumer prices (annual %)</wb:indicator>
+    <wb:country id="KR">Korea, Rep.</wb:country>
+    <wb:countryiso3code>KOR</wb:countryiso3code>
+    <wb:date>2025</wb:date>
+    <wb:value>2.12309421458659</wb:value>
+    <wb:unit />
+    <wb:obs_status />
+    <wb:decimal>1</wb:decimal>
+  </wb:data>
+  <wb:data>
+    <wb:indicator id="FP.CPI.TOTL.ZG">Inflation, consumer prices (annual %)</wb:indicator>
+    <wb:country id="KR">Korea, Rep.</wb:country>
+    <wb:countryiso3code>KOR</wb:countryiso3code>
+    <wb:date>2024</wb:date>
+    <wb:value>2.32174328643542</wb:value>
+    <wb:unit />
+    <wb:obs_status />
+    <wb:decimal>1</wb:decimal>
+  </wb:data>
+  <wb:data>
+    <wb:indicator id="FP.CPI.TOTL.ZG">Inflation, consumer prices (annual %)</wb:indicator>
+    <wb:country id="KR">Korea, Rep.</wb:country>
+    <wb:countryiso3code>KOR</wb:countryiso3code>
+    <wb:date>2023</wb:date>
+    <wb:value>3.5974562502901</wb:value>
+    <wb:unit />
+    <wb:obs_status />
+    <wb:decimal>1</wb:decimal>
+  </wb:data>
+  <wb:data>
+    <wb:indicator id="FP.CPI.TOTL.ZG">Inflation, consumer prices (annual %)</wb:indicator>
+    <wb:country id="KR">Korea, Rep.</wb:country>
+    <wb:countryiso3code>KOR</wb:countryiso3code>
+    <wb:date>2022</wb:date>
+    <wb:value>5.08951365062841</wb:value>
+    <wb:unit />
+    <wb:obs_status />
+    <wb:decimal>1</wb:decimal>
+  </wb:data>
+  <wb:data>
+    <wb:indicator id="FP.CPI.TOTL.ZG">Inflation, consumer prices (annual %)</wb:indicator>
+    <wb:country id="KR">Korea, Rep.</wb:country>
+    <wb:countryiso3code>KOR</wb:countryiso3code>
+    <wb:date>2021</wb:date>
+    <wb:value>2.49833333333339</wb:value>
+    <wb:unit />
+    <wb:obs_status />
+    <wb:decimal>1</wb:decimal>
+  </wb:data>
+  <wb:data>
+    <wb:indicator id="FP.CPI.TOTL.ZG">Inflation, consumer prices (annual %)</wb:indicator>
+    <wb:country id="KR">Korea, Rep.</wb:country>
+    <wb:countryiso3code>KOR</wb:countryiso3code>
+    <wb:date>2020</wb:date>
+    <wb:value>0.537288023411737</wb:value>
+    <wb:unit />
+    <wb:obs_status />
+    <wb:decimal>1</wb:decimal>
+  </wb:data>
+  <wb:data>
+    <wb:indicator id="FP.CPI.TOTL.ZG">Inflation, consumer prices (annual %)</wb:indicator>
+    <wb:country id="KR">Korea, Rep.</wb:country>
+    <wb:countryiso3code>KOR</wb:countryiso3code>
+    <wb:date>2019</wb:date>
+    <wb:value>0.383000303608135</wb:value>
+    <wb:unit />
+    <wb:obs_status />
+    <wb:decimal>1</wb:decimal>
+  </wb:data>
+  <wb:data>
+    <wb:indicator id="NY.GDP.PCAP.KD.ZG">GDP per capita growth (annual %)</wb:indicator>
+    <wb:country id="CN">China</wb:country>
+    <wb:countryiso3code>CHN</wb:countryiso3code>
+    <wb:date>2025</wb:date>
+    <wb:value>5.13829164139675</wb:value>
+    <wb:unit />
+    <wb:obs_status />
+    <wb:decimal>1</wb:decimal>
+  </wb:data>
+  <wb:data>
+    <wb:indicator id="NY.GDP.PCAP.KD.ZG">GDP per capita growth (annual %)</wb:indicator>
+    <wb:country id="CN">China</wb:country>
+    <wb:countryiso3code>CHN</wb:countryiso3code>
+    <wb:date>2024</wb:date>
+    <wb:value>5.08754856303446</wb:value>
+    <wb:unit />
+    <wb:obs_status />
+    <wb:decimal>1</wb:decimal>
+  </wb:data>
+  <wb:data>
+    <wb:indicator id="NY.GDP.PCAP.KD.ZG">GDP per capita growth (annual %)</wb:indicator>
+    <wb:country id="CN">China</wb:country>
+    <wb:countryiso3code>CHN</wb:countryiso3code>
+    <wb:date>2023</wb:date>
+    <wb:value>5.52547619540933</wb:value>
+    <wb:unit />
+    <wb:obs_status />
+    <wb:decimal>1</wb:decimal>
+  </wb:data>
+  <wb:data>
+    <wb:indicator id="NY.GDP.PCAP.KD.ZG">GDP per capita growth (annual %)</wb:indicator>
+    <wb:country id="CN">China</wb:country>
+    <wb:countryiso3code>CHN</wb:countryiso3code>
+    <wb:date>2022</wb:date>
+    <wb:value>3.14736528950196</wb:value>
+    <wb:unit />
+    <wb:obs_status />
+    <wb:decimal>1</wb:decimal>
+  </wb:data>
+  <wb:data>
+    <wb:indicator id="NY.GDP.PCAP.KD.ZG">GDP per capita growth (annual %)</wb:indicator>
+    <wb:country id="CN">China</wb:country>
+    <wb:countryiso3code>CHN</wb:countryiso3code>
+    <wb:date>2021</wb:date>
+    <wb:value>8.47352592384939</wb:value>
+    <wb:unit />
+    <wb:obs_status />
+    <wb:decimal>1</wb:decimal>
+  </wb:data>
+  <wb:data>
+    <wb:indicator id="NY.GDP.PCAP.KD.ZG">GDP per capita growth (annual %)</wb:indicator>
+    <wb:country id="CN">China</wb:country>
+    <wb:countryiso3code>CHN</wb:countryiso3code>
+    <wb:date>2020</wb:date>
+    <wb:value>2.09618372204399</wb:value>
+    <wb:unit />
+    <wb:obs_status />
+    <wb:decimal>1</wb:decimal>
+  </wb:data>
+  <wb:data>
+    <wb:indicator id="NY.GDP.PCAP.KD.ZG">GDP per capita growth (annual %)</wb:indicator>
+    <wb:country id="CN">China</wb:country>
+    <wb:countryiso3code>CHN</wb:countryiso3code>
+    <wb:date>2019</wb:date>
+    <wb:value>5.69178029552671</wb:value>
+    <wb:unit />
+    <wb:obs_status />
+    <wb:decimal>1</wb:decimal>
+  </wb:data>
+  <wb:data>
+    <wb:indicator id="NY.GDP.PCAP.KD.ZG">GDP per capita growth (annual %)</wb:indicator>
+    <wb:country id="JP">Japan</wb:country>
+    <wb:countryiso3code>JPN</wb:countryiso3code>
+    <wb:date>2025</wb:date>
+    <wb:value>1.69235502736154</wb:value>
+    <wb:unit />
+    <wb:obs_status />
+    <wb:decimal>1</wb:decimal>
+  </wb:data>
+  <wb:data>
+    <wb:indicator id="NY.GDP.PCAP.KD.ZG">GDP per capita growth (annual %)</wb:indicator>
+    <wb:country id="JP">Japan</wb:country>
+    <wb:countryiso3code>JPN</wb:countryiso3code>
+    <wb:date>2024</wb:date>
+    <wb:value>0.195469592184395</wb:value>
+    <wb:unit />
+    <wb:obs_status />
+    <wb:decimal>1</wb:decimal>
+  </wb:data>
+  <wb:data>
+    <wb:indicator id="NY.GDP.PCAP.KD.ZG">GDP per capita growth (annual %)</wb:indicator>
+    <wb:country id="JP">Japan</wb:country>
+    <wb:countryiso3code>JPN</wb:countryiso3code>
+    <wb:date>2023</wb:date>
+    <wb:value>1.21286714128739</wb:value>
+    <wb:unit />
+    <wb:obs_status />
+    <wb:decimal>1</wb:decimal>
+  </wb:data>
+  <wb:data>
+    <wb:indicator id="NY.GDP.PCAP.KD.ZG">GDP per capita growth (annual %)</wb:indicator>
+    <wb:country id="JP">Japan</wb:country>
+    <wb:countryiso3code>JPN</wb:countryiso3code>
+    <wb:date>2022</wb:date>
+    <wb:value>1.78240958675406</wb:value>
+    <wb:unit />
+    <wb:obs_status />
+    <wb:decimal>1</wb:decimal>
+  </wb:data>
+  <wb:data>
+    <wb:indicator id="NY.GDP.PCAP.KD.ZG">GDP per capita growth (annual %)</wb:indicator>
+    <wb:country id="JP">Japan</wb:country>
+    <wb:countryiso3code>JPN</wb:countryiso3code>
+    <wb:date>2021</wb:date>
+    <wb:value>4.04163849701511</wb:value>
+    <wb:unit />
+    <wb:obs_status />
+    <wb:decimal>1</wb:decimal>
+  </wb:data>
+  <wb:data>
+    <wb:indicator id="NY.GDP.PCAP.KD.ZG">GDP per capita growth (annual %)</wb:indicator>
+    <wb:country id="JP">Japan</wb:country>
+    <wb:countryiso3code>JPN</wb:countryiso3code>
+    <wb:date>2020</wb:date>
+    <wb:value>-4.00127136367016</wb:value>
+    <wb:unit />
+    <wb:obs_status />
+    <wb:decimal>1</wb:decimal>
+  </wb:data>
+  <wb:data>
+    <wb:indicator id="NY.GDP.PCAP.KD.ZG">GDP per capita growth (annual %)</wb:indicator>
+    <wb:country id="JP">Japan</wb:country>
+    <wb:countryiso3code>JPN</wb:countryiso3code>
+    <wb:date>2019</wb:date>
+    <wb:value>-0.168366879621402</wb:value>
+    <wb:unit />
+    <wb:obs_status />
+    <wb:decimal>1</wb:decimal>
+  </wb:data>
+  <wb:data>
+    <wb:indicator id="NY.GDP.PCAP.KD.ZG">GDP per capita growth (annual %)</wb:indicator>
+    <wb:country id="KR">Korea, Rep.</wb:country>
+    <wb:countryiso3code>KOR</wb:countryiso3code>
+    <wb:date>2025</wb:date>
+    <wb:value>1.13698114634992</wb:value>
+    <wb:unit />
+    <wb:obs_status />
+    <wb:decimal>1</wb:decimal>
+  </wb:data>
+  <wb:data>
+    <wb:indicator id="NY.GDP.PCAP.KD.ZG">GDP per capita growth (annual %)</wb:indicator>
+    <wb:country id="KR">Korea, Rep.</wb:country>
+    <wb:countryiso3code>KOR</wb:countryiso3code>
+    <wb:date>2024</wb:date>
+    <wb:value>1.92783227201599</wb:value>
+    <wb:unit />
+    <wb:obs_status />
+    <wb:decimal>1</wb:decimal>
+  </wb:data>
+  <wb:data>
+    <wb:indicator id="NY.GDP.PCAP.KD.ZG">GDP per capita growth (annual %)</wb:indicator>
+    <wb:country id="KR">Korea, Rep.</wb:country>
+    <wb:countryiso3code>KOR</wb:countryiso3code>
+    <wb:date>2023</wb:date>
+    <wb:value>1.50434142529414</wb:value>
+    <wb:unit />
+    <wb:obs_status />
+    <wb:decimal>1</wb:decimal>
+  </wb:data>
+  <wb:data>
+    <wb:indicator id="NY.GDP.PCAP.KD.ZG">GDP per capita growth (annual %)</wb:indicator>
+    <wb:country id="KR">Korea, Rep.</wb:country>
+    <wb:countryiso3code>KOR</wb:countryiso3code>
+    <wb:date>2022</wb:date>
+    <wb:value>2.92034561376229</wb:value>
+    <wb:unit />
+    <wb:obs_status />
+    <wb:decimal>1</wb:decimal>
+  </wb:data>
+  <wb:data>
+    <wb:indicator id="NY.GDP.PCAP.KD.ZG">GDP per capita growth (annual %)</wb:indicator>
+    <wb:country id="KR">Korea, Rep.</wb:country>
+    <wb:countryiso3code>KOR</wb:countryiso3code>
+    <wb:date>2021</wb:date>
+    <wb:value>4.747751556973</wb:value>
+    <wb:unit />
+    <wb:obs_status />
+    <wb:decimal>1</wb:decimal>
+  </wb:data>
+  <wb:data>
+    <wb:indicator id="NY.GDP.PCAP.KD.ZG">GDP per capita growth (annual %)</wb:indicator>
+    <wb:country id="KR">Korea, Rep.</wb:country>
+    <wb:countryiso3code>KOR</wb:countryiso3code>
+    <wb:date>2020</wb:date>
+    <wb:value>-0.837051834035137</wb:value>
+    <wb:unit />
+    <wb:obs_status />
+    <wb:decimal>1</wb:decimal>
+  </wb:data>
+  <wb:data>
+    <wb:indicator id="NY.GDP.PCAP.KD.ZG">GDP per capita growth (annual %)</wb:indicator>
+    <wb:country id="KR">Korea, Rep.</wb:country>
+    <wb:countryiso3code>KOR</wb:countryiso3code>
+    <wb:date>2019</wb:date>
+    <wb:value>1.95849636720857</wb:value>
+    <wb:unit />
+    <wb:obs_status />
+    <wb:decimal>1</wb:decimal>
+  </wb:data>
+  <wb:data>
+    <wb:indicator id="PA.NUS.FCRF">Official exchange rate (LCU per US$, period average)</wb:indicator>
+    <wb:country id="CN">China</wb:country>
+    <wb:countryiso3code>CHN</wb:countryiso3code>
+    <wb:date>2025</wb:date>
+    <wb:value>7.18984737402171</wb:value>
+    <wb:unit />
+    <wb:obs_status />
+    <wb:decimal>2</wb:decimal>
+  </wb:data>
+  <wb:data>
+    <wb:indicator id="PA.NUS.FCRF">Official exchange rate (LCU per US$, period average)</wb:indicator>
+    <wb:country id="CN">China</wb:country>
+    <wb:countryiso3code>CHN</wb:countryiso3code>
+    <wb:date>2024</wb:date>
+    <wb:value>7.19749110789916</wb:value>
+    <wb:unit />
+    <wb:obs_status />
+    <wb:decimal>2</wb:decimal>
+  </wb:data>
+  <wb:data>
+    <wb:indicator id="PA.NUS.FCRF">Official exchange rate (LCU per US$, period average)</wb:indicator>
+    <wb:country id="CN">China</wb:country>
+    <wb:countryiso3code>CHN</wb:countryiso3code>
+    <wb:date>2023</wb:date>
+    <wb:value>7.0839984234363</wb:value>
+    <wb:unit />
+    <wb:obs_status />
+    <wb:decimal>2</wb:decimal>
+  </wb:data>
+  <wb:data>
+    <wb:indicator id="PA.NUS.FCRF">Official exchange rate (LCU per US$, period average)</wb:indicator>
+    <wb:country id="CN">China</wb:country>
+    <wb:countryiso3code>CHN</wb:countryiso3code>
+    <wb:date>2022</wb:date>
+    <wb:value>6.73715811237118</wb:value>
+    <wb:unit />
+    <wb:obs_status />
+    <wb:decimal>2</wb:decimal>
+  </wb:data>
+  <wb:data>
+    <wb:indicator id="PA.NUS.FCRF">Official exchange rate (LCU per US$, period average)</wb:indicator>
+    <wb:country id="CN">China</wb:country>
+    <wb:countryiso3code>CHN</wb:countryiso3code>
+    <wb:date>2021</wb:date>
+    <wb:value>6.44897518024316</wb:value>
+    <wb:unit />
+    <wb:obs_status />
+    <wb:decimal>2</wb:decimal>
+  </wb:data>
+  <wb:data>
+    <wb:indicator id="PA.NUS.FCRF">Official exchange rate (LCU per US$, period average)</wb:indicator>
+    <wb:country id="CN">China</wb:country>
+    <wb:countryiso3code>CHN</wb:countryiso3code>
+    <wb:date>2020</wb:date>
+    <wb:value>6.90076726944924</wb:value>
+    <wb:unit />
+    <wb:obs_status />
+    <wb:decimal>2</wb:decimal>
+  </wb:data>
+  <wb:data>
+    <wb:indicator id="PA.NUS.FCRF">Official exchange rate (LCU per US$, period average)</wb:indicator>
+    <wb:country id="CN">China</wb:country>
+    <wb:countryiso3code>CHN</wb:countryiso3code>
+    <wb:date>2019</wb:date>
+    <wb:value>6.90838500992901</wb:value>
+    <wb:unit />
+    <wb:obs_status />
+    <wb:decimal>2</wb:decimal>
+  </wb:data>
+  <wb:data>
+    <wb:indicator id="PA.NUS.FCRF">Official exchange rate (LCU per US$, period average)</wb:indicator>
+    <wb:country id="JP">Japan</wb:country>
+    <wb:countryiso3code>JPN</wb:countryiso3code>
+    <wb:date>2025</wb:date>
+    <wb:value>149.657926890951</wb:value>
+    <wb:unit />
+    <wb:obs_status />
+    <wb:decimal>2</wb:decimal>
+  </wb:data>
+  <wb:data>
+    <wb:indicator id="PA.NUS.FCRF">Official exchange rate (LCU per US$, period average)</wb:indicator>
+    <wb:country id="JP">Japan</wb:country>
+    <wb:countryiso3code>JPN</wb:countryiso3code>
+    <wb:date>2024</wb:date>
+    <wb:value>151.366291302751</wb:value>
+    <wb:unit />
+    <wb:obs_status />
+    <wb:decimal>2</wb:decimal>
+  </wb:data>
+  <wb:data>
+    <wb:indicator id="PA.NUS.FCRF">Official exchange rate (LCU per US$, period average)</wb:indicator>
+    <wb:country id="JP">Japan</wb:country>
+    <wb:countryiso3code>JPN</wb:countryiso3code>
+    <wb:date>2023</wb:date>
+    <wb:value>140.49110006234</wb:value>
+    <wb:unit />
+    <wb:obs_status />
+    <wb:decimal>2</wb:decimal>
+  </wb:data>
+  <wb:data>
+    <wb:indicator id="PA.NUS.FCRF">Official exchange rate (LCU per US$, period average)</wb:indicator>
+    <wb:country id="JP">Japan</wb:country>
+    <wb:countryiso3code>JPN</wb:countryiso3code>
+    <wb:date>2022</wb:date>
+    <wb:value>131.498140443763</wb:value>
+    <wb:unit />
+    <wb:obs_status />
+    <wb:decimal>2</wb:decimal>
+  </wb:data>
+  <wb:data>
+    <wb:indicator id="PA.NUS.FCRF">Official exchange rate (LCU per US$, period average)</wb:indicator>
+    <wb:country id="JP">Japan</wb:country>
+    <wb:countryiso3code>JPN</wb:countryiso3code>
+    <wb:date>2021</wb:date>
+    <wb:value>109.754323839417</wb:value>
+    <wb:unit />
+    <wb:obs_status />
+    <wb:decimal>2</wb:decimal>
+  </wb:data>
+  <wb:data>
+    <wb:indicator id="PA.NUS.FCRF">Official exchange rate (LCU per US$, period average)</wb:indicator>
+    <wb:country id="JP">Japan</wb:country>
+    <wb:countryiso3code>JPN</wb:countryiso3code>
+    <wb:date>2020</wb:date>
+    <wb:value>106.774582262437</wb:value>
+    <wb:unit />
+    <wb:obs_status />
+    <wb:decimal>2</wb:decimal>
+  </wb:data>
+  <wb:data>
+    <wb:indicator id="PA.NUS.FCRF">Official exchange rate (LCU per US$, period average)</wb:indicator>
+    <wb:country id="JP">Japan</wb:country>
+    <wb:countryiso3code>JPN</wb:countryiso3code>
+    <wb:date>2019</wb:date>
+    <wb:value>109.009665900863</wb:value>
+    <wb:unit />
+    <wb:obs_status />
+    <wb:decimal>2</wb:decimal>
+  </wb:data>
+  <wb:data>
+    <wb:indicator id="PA.NUS.FCRF">Official exchange rate (LCU per US$, period average)</wb:indicator>
+    <wb:country id="KR">Korea, Rep.</wb:country>
+    <wb:countryiso3code>KOR</wb:countryiso3code>
+    <wb:date>2025</wb:date>
+    <wb:value>1422.44083333333</wb:value>
+    <wb:unit />
+    <wb:obs_status />
+    <wb:decimal>2</wb:decimal>
+  </wb:data>
+  <wb:data>
+    <wb:indicator id="PA.NUS.FCRF">Official exchange rate (LCU per US$, period average)</wb:indicator>
+    <wb:country id="KR">Korea, Rep.</wb:country>
+    <wb:countryiso3code>KOR</wb:countryiso3code>
+    <wb:date>2024</wb:date>
+    <wb:value>1363.375</wb:value>
+    <wb:unit />
+    <wb:obs_status />
+    <wb:decimal>2</wb:decimal>
+  </wb:data>
+  <wb:data>
+    <wb:indicator id="PA.NUS.FCRF">Official exchange rate (LCU per US$, period average)</wb:indicator>
+    <wb:country id="KR">Korea, Rep.</wb:country>
+    <wb:countryiso3code>KOR</wb:countryiso3code>
+    <wb:date>2023</wb:date>
+    <wb:value>1305.6625</wb:value>
+    <wb:unit />
+    <wb:obs_status />
+    <wb:decimal>2</wb:decimal>
+  </wb:data>
+  <wb:data>
+    <wb:indicator id="PA.NUS.FCRF">Official exchange rate (LCU per US$, period average)</wb:indicator>
+    <wb:country id="KR">Korea, Rep.</wb:country>
+    <wb:countryiso3code>KOR</wb:countryiso3code>
+    <wb:date>2022</wb:date>
+    <wb:value>1291.44666666666</wb:value>
+    <wb:unit />
+    <wb:obs_status />
+    <wb:decimal>2</wb:decimal>
+  </wb:data>
+  <wb:data>
+    <wb:indicator id="PA.NUS.FCRF">Official exchange rate (LCU per US$, period average)</wb:indicator>
+    <wb:country id="KR">Korea, Rep.</wb:country>
+    <wb:countryiso3code>KOR</wb:countryiso3code>
+    <wb:date>2021</wb:date>
+    <wb:value>1143.95166666666</wb:value>
+    <wb:unit />
+    <wb:obs_status />
+    <wb:decimal>2</wb:decimal>
+  </wb:data>
+  <wb:data>
+    <wb:indicator id="PA.NUS.FCRF">Official exchange rate (LCU per US$, period average)</wb:indicator>
+    <wb:country id="KR">Korea, Rep.</wb:country>
+    <wb:countryiso3code>KOR</wb:countryiso3code>
+    <wb:date>2020</wb:date>
+    <wb:value>1180.26583333333</wb:value>
+    <wb:unit />
+    <wb:obs_status />
+    <wb:decimal>2</wb:decimal>
+  </wb:data>
+  <wb:data>
+    <wb:indicator id="PA.NUS.FCRF">Official exchange rate (LCU per US$, period average)</wb:indicator>
+    <wb:country id="KR">Korea, Rep.</wb:country>
+    <wb:countryiso3code>KOR</wb:countryiso3code>
+    <wb:date>2019</wb:date>
+    <wb:value>1165.3575</wb:value>
+    <wb:unit />
+    <wb:obs_status />
+    <wb:decimal>2</wb:decimal>
+  </wb:data>
+</wb:data>

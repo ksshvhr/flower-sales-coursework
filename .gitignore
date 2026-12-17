@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+data/raw/
+data/prepared/
+results/
+Дашборд_цветы.html
+*.zip
+.DS_Store
